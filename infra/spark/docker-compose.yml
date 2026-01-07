@@ -1,0 +1,13 @@
+services:
+  spark:
+    image: bitnami/spark:3.5
+    container_name: spark
+    environment:
+      - SPARK_MODE=master
+    ports:
+      - "4040:4040"   # Spark UI (when a job runs)
+      - "8080:8080"   # Spark master UI
+    volumes:
+      - ../../:/workspace
+    working_dir: /workspace
+    command: ["bash", "-lc", "sleep infinity"]

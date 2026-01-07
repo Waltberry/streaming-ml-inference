@@ -1,0 +1,17 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# mlflow
+mlruns/
+mlartifacts/
+
+# spark
+spark-warehouse/
+checkpoint/
+
+# misc
+.DS_Store
+.env
